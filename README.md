@@ -1,4 +1,4 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
+<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/51351dcb-50c9-4f6b-a849-1d13d48c9e3e" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 ## 3. Implementation of programs using conditional statements.
 ## 4. Implementation of programs using various control statements.
@@ -55,8 +55,10 @@
   Else, print Grade F.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/9835ba13-ed01-448f-96b7-94ac219c792b" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/6661275a-1392-4e2d-8e92-4be51861448e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -87,9 +89,12 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/03c28765-79ad-4fa3-8783-e640bfef80ca" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/8e76646c-235b-48e9-a018-6601276ee75d" />
+
 # Result: 
+
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
@@ -130,8 +135,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (86)" src="https://github.com/user-attachments/assets/4676dfea-d0e5-4d00-b6de-b7fbccdc40fb" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (86)" src="https://github.com/user-attachments/assets/4d9c832c-c622-4ebe-978e-d8ea1b18fa03" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -178,8 +185,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/adbc3aa6-c5fe-41da-8719-c763e78063ab" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/8209a37e-62fc-4f1a-9e6a-f61be375fbf0" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -231,7 +240,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
-  Stop
+  Stop<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/48f51458-cbaa-4f9a-90cf-8145881d86eb" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
